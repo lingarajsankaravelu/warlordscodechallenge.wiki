@@ -15,8 +15,8 @@ di􀃗erent page.
 ● API Parameters:
 
 Sample data from API(JSON) -
-[
-{
+
+[{
 "name":"Battle of the Golden Tooth",
 "year":298,
 "battle_number":1,
